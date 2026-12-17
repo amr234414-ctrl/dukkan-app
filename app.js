@@ -317,8 +317,8 @@
     h += '<div class="sum-row"><span>' + esc(t('cart.delivery')) + '</span><span>' + (tt.fee ? esc(money(tt.fee)) : esc(t('cart.free'))) + '</span></div>';
     h += '<div class="sum-row total"><span>' + esc(t('cart.total')) + '</span><span>' + esc(money(tt.total)) + '</span></div>';
     h += '<div style="display:flex;gap:8px;margin-top:12px">' +
-      '<button class="btn btn-primary btn-block" type="button" data-action="checkout"' + (lines.length ? '' : ' disabled') + '>' + esc(t('cart.checkout')) + '</button>' +
-      '<button class="btn btn-ghost" type="button" data-action="close-cart">' + esc(t('cart.continue')) + '</button></div>';
+      '<button class="btn btn-primary" style="flex:1 1 auto" type="button" data-action="checkout"' + (lines.length ? '' : ' disabled') + '>' + esc(t('cart.checkout')) + '</button>' +
+      '<button class="btn btn-ghost" style="flex:0 0 auto" type="button" data-action="close-cart">' + esc(t('cart.continue')) + '</button></div>';
     h += '</div>';
     el.innerHTML = h;
   }
